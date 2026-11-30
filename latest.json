@@ -1,12 +1,12 @@
 {
-  "version": "0.7.0",
-  "versionCode": 11,
-  "runtimeVersion": "09e6bb6b73820fca928620888982844e5bf21b0d",
-  "url": "https://mh.inigo.co.in/mentorheart-0.7.0.apk",
-  "size": 57404700,
-  "date": "2026-11-26",
+  "version": "0.8.0",
+  "versionCode": 13,
+  "runtimeVersion": "7d24b7ae066abb838e999a71ff545b67ff650be5",
+  "url": "https://mh.inigo.co.in/mentorheart-0.8.0.apk",
+  "size": 57753200,
+  "date": "2026-11-30",
   "notes": [
-    "Scan opens Google's document scanner: it finds the page and takes the photo by itself",
-    "Pages turn at once"
+    "Notifications show the Mentor Heart kolam heart, so you can tell them from other apps",
+    "Built on the newest versions of the parts the app runs on"
   ]
 }
