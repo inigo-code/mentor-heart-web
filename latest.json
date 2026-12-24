@@ -1,12 +1,12 @@
 {
-  "version": "0.9.1",
-  "versionCode": 18,
-  "runtimeVersion": "c9c087276680582d71ca04d0ddfa726e87316213",
-  "url": "https://mh.inigo.co.in/mentorheart-0.9.1.apk",
-  "size": 57495012,
-  "date": "2026-12-12",
+  "version": "0.9.2",
+  "versionCode": 19,
+  "runtimeVersion": "fb8170003667fa30a3b894413bd48a66f3a67410",
+  "url": "https://mh.inigo.co.in/mentorheart-0.9.2.apk",
+  "size": 57520792,
+  "date": "2026-12-24",
   "notes": [
-    "The icon and opening screen in the app's own colours",
-    "The opening screen follows your phone's light or dark mode"
+    "The icon and opening screen in the six day colours",
+    "The opening screen matches the look you choose in Settings"
   ]
 }
